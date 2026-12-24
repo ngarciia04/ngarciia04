@@ -1,85 +1,26 @@
 <div align="center">
-  <img src="https://i.imgur.com/1ytMCRK.jpeg" alt="Nacho García" width="100%" style="max-width:800px; border-radius:12px;" />
-</div>
 
-<br>
+<img src="./assets/header.svg" alt="Nacho García, desarrollador front-end en La Rioja" width="100%" />
 
-<div align="center">
-  <h1>Nacho García 👋</h1>
-  <p>Haciendo front-end ahora · Interfaces limpias de vez en cuando :) </p>
-</div>
-
-<br>
-
----
-
-### 🧑‍💻 Sobre mí
-
-- 🌍 Vivo en **La Rioja, España**
-- 🌱 Actualmente en **front-end**
-- ⚡ Me importa el **diseño**, la **accesibilidad** y el **rendimiento**
-
----
-
-### 🛠️ Stack tecnológico
-
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="48" height="48" />
-      <br><sub><b>HTML5</b></sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="48" height="48" />
-      <br><sub><b>CSS3</b></sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" />
-      <br><sub><b>JavaScript</b></sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" />
-      <br><sub><b>Python</b></sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/wordpress/wordpress-original.svg" alt="WordPress" width="48" height="48" />
-      <br><sub><b>WordPress</b></sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="48" height="48" />
-      <br><sub><b>Linux</b></sub>
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows8/windows8-original.svg" alt="Windows Server" width="48" height="48" />
-      <br><sub><b>Windows Server</b></sub>
-    </td>
-  </tr>
-</table>
-
----
-
-### 🤝 Contacto
-
-<p>
-  <a href="https://www.linkedin.com/in/nacho-garc%C3%ADa-esteso/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="28" width="36" />
-  </a>
-  &nbsp;
-  <a href="https://stackoverflow.com/users/21252862" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="Stack Overflow" height="28" width="36" />
-  </a>
-</p>
-
----
-
-### ☕ Apóyame
-
-<a href="https://ko-fi.com/ngarciia04" target="_blank">
-  <img src="https://cdn.ko-fi.com/cdn/kofi3.png?v=3" height="40" width="170" alt="Invítame a un café" />
-</a>
+<a href="https://www.linkedin.com/in/nacho-garc%C3%ADa-esteso/"><img src="./assets/linkedin.svg" alt="LinkedIn" height="40" /></a>
+<a href="https://stackoverflow.com/users/21252862"><img src="./assets/stackoverflow.svg" alt="Stack Overflow" height="40" /></a>
+<a href="https://ko-fi.com/ngarciia04"><img src="./assets/kofi.svg" alt="Invítame a un café en Ko-fi" height="40" /></a>
 
 <br><br>
 
-<div align="center">
-  <sub>Gracias por pasarte por aquí ✦</sub>
+<img src="./assets/about.svg" alt="Sobre mí: centrado en front-end, desde La Rioja. Me fijo en diseño, accesibilidad, rendimiento y código limpio." width="100%" />
+
+<br><br>
+
+<img src="./assets/stack.svg" alt="HTML5, CSS3, JavaScript, Python, WordPress, Linux y Windows Server" width="100%" />
+
+<br><br>
+
+<img src="https://github-readme-stats.vercel.app/api?username=ngarciia04&amp;show_icons=true&amp;locale=es&amp;hide_border=true&amp;bg_color=10161f&amp;title_color=1f9bde&amp;text_color=c9d1d9&amp;icon_color=1f9bde&amp;ring_color=1f9bde" alt="Estadísticas de GitHub" height="170" />
+<img src="https://streak-stats.demolab.com?user=ngarciia04&amp;locale=es&amp;hide_border=true&amp;background=10161f&amp;ring=1f9bde&amp;fire=1f9bde&amp;currStreakLabel=1f9bde&amp;currStreakNum=f0f6fc&amp;sideNums=f0f6fc&amp;sideLabels=c9d1d9&amp;dates=8b949e" alt="Racha de contribuciones" height="170" />
+
+<br><br>
+
+<img src="./assets/footer.svg" alt="Gracias por pasarte por aquí" width="100%" />
+
 </div>
